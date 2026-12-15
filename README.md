@@ -6,7 +6,7 @@ Email Me 👉 ✉️ **autodidactmanish1@gmail.com**. 😊😊
 
 ## 👨‍💻 About Me
 
-Hi 👋, I'm **Manish Chaudhari** — a passionate **Frontend Developer** who loves building modern, responsive, and user-friendly web applications.
+Hi 👋, I'm **Manish Chaudhari** — a passionate **React + Node Developer** who loves building modern, responsive, and user-friendly web applications.
 
 🚀 I enjoy transforming ideas into interactive digital experiences using clean code and modern web technologies.
 
