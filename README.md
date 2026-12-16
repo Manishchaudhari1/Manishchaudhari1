@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm MANISH CHAUDHARI
-**A passionate Frontend DEVELOPER**
+**A passionate React + Node js / fullstack DEVELOPER**
 
 Email Me 👉 ✉️ **autodidactmanish1@gmail.com**. 😊😊
 
