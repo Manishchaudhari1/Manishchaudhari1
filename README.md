@@ -1,14 +1,14 @@
-# 💫 Hi 👋, I'm MANISH CHAUDHARI
+# 💫 Hi , I'm MANISH CHAUDHARI
 **A passionate React + Node js / fullstack DEVELOPER**
 
-Email Me 👉 ✉️ **autodidactmanish1@gmail.com**. 😊😊
+Email Me 👉 ✉️ **autodidactmanish1@gmail.com**.
 
 
 ## 👨‍💻 About Me
 
 Hi 👋, I'm **Manish Chaudhari** — a passionate **React + Node Developer** who loves building modern, responsive, and user-friendly web applications.
 
-🚀 I enjoy transforming ideas into interactive digital experiences using clean code and modern web technologies.
+ I enjoy transforming ideas into interactive digital experiences using clean code and modern web technologies.
 
 - 🌱 **I’m currently learning:**Linux,Operating system, Networking,CI/CD pipeline,AWS,Containers & Container Orchestration,Monitoring & Logging to become a DevOps
 - 📫 **How to reach me:** autodidactmanish1@gmail.com
