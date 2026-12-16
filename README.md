@@ -10,10 +10,9 @@ Hi 👋, I'm **Manish Chaudhari** — a passionate **React + Node Developer** wh
 
 🚀 I enjoy transforming ideas into interactive digital experiences using clean code and modern web technologies.
 
-- 🌱 **I’m currently learning:**Node.js,Express.js,Mongodb
+- 🌱 **I’m currently learning:**Linux,Operating system, Networking,CI/CD pipeline,AWS,Containers & Container Orchestration,Monitoring & Logging to become a DevOps
 - 📫 **How to reach me:** autodidactmanish1@gmail.com
 - 😄 **Pronouns:** Manish
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/manish_chaudhari735) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:autodidactmanish1@gmail.com) 
