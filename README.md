@@ -23,8 +23,6 @@ Hi 👋, I'm **Manish Chaudhari** — a passionate **React + Node Developer** wh
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Authentication](https://img.shields.io/badge/Authentication-4285F4?style=for-the-badge&logo=auth0&logoColor=white)
 ![Authorization](https://img.shields.io/badge/Authorization-6C3483?style=for-the-badge&logo=security&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
-![Passport.js](https://img.shields.io/badge/Passport.js-34E27A?style=for-the-badge&logo=passport&logoColor=black)
 ![bcrypt](https://img.shields.io/badge/bcrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white)
 
 
